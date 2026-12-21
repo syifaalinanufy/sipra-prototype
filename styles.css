@@ -1,0 +1,43 @@
+body{margin:0;background:#F5F7F6;color:#17211C;font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.5}
+a{color:#0E5E3A}a:hover{color:#0A4229}
+*{box-sizing:border-box}
+h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;margin:0;color:#17211C}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid transparent;font:600 14px Inter,sans-serif;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn-p{background:#0E5E3A;color:#fff}.btn-p:hover{background:#0A4229;color:#fff}
+.btn-s{background:#fff;color:#17211C;border-color:#C9D3CE}.btn-s:hover{background:#EEF3F0;color:#17211C}
+.btn-d{background:#fff;color:#B42318;border-color:#F1B8B2}.btn-d:hover{background:#FDECEA;color:#B42318}
+.btn-g{background:#A86A12;color:#fff}.btn-g:hover{background:#8A5610;color:#fff}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.card{background:#fff;border:1px solid #DCE3DF;border-radius:14px}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:600;white-space:nowrap}
+.b-green{background:#E3F1E9;color:#0B4F31}.b-gold{background:#FBF1DE;color:#7A4D0B}.b-blue{background:#E6EEFF;color:#1E40AF}
+.b-red{background:#FDECEA;color:#9F1F14}.b-gray{background:#EEF1EF;color:#3F4A44}.b-purple{background:#F1EBFF;color:#5B21B6}
+.muted{color:#55615B}
+.lbl{display:block;font-size:13px;font-weight:600;margin:0 0 6px;color:#2B3630}
+.inp{width:100%;min-height:44px;padding:10px 12px;border:1px solid #C9D3CE;border-radius:10px;font:15px Inter,sans-serif;background:#fff;color:#17211C}
+.inp:focus{outline:2px solid #0E5E3A;outline-offset:1px;border-color:#0E5E3A}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;font-size:12.5px;font-weight:600;color:#55615B;padding:10px 12px;border-bottom:1px solid #DCE3DF;white-space:nowrap}
+.tbl td{padding:12px;border-bottom:1px solid #EEF1EF;vertical-align:top}
+.pill{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #C9D3CE;background:#fff;color:#17211C;font:600 13.5px Inter,sans-serif;cursor:pointer}
+.pill.on{background:#0E5E3A;border-color:#0E5E3A;color:#fff}
+.nav{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;border-radius:10px;color:#DDEBE3;text-decoration:none;font-weight:500;font-size:14.5px}
+.nav:hover{background:rgba(255,255,255,.08);color:#fff}
+.nav.on{background:#fff;color:#0E5E3A;font-weight:600}
+.rolelink{color:#E9EFEC;text-decoration:none;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.25)}
+.rolelink:hover{background:rgba(255,255,255,.12);color:#fff}
+.rolelink.on{background:#F4C56A;color:#2A1C03;border-color:#F4C56A}
+.side{flex:1 1 248px;max-width:100%;background:#0E5E3A;color:#fff;padding:20px 14px;display:flex;flex-direction:column;gap:4px}
+@media (min-width:900px){.side{flex:0 0 248px}}
+.row-sel{cursor:pointer}
+.row-sel:hover td{background:#F7FAF8}
+.row-on td{background:#EAF4EE}
+.listbtn{display:block;width:100%;text-align:left;background:#fff;border:1px solid #DCE3DF;border-radius:12px;padding:14px;cursor:pointer;font:inherit;color:inherit}
+.listbtn:hover{border-color:#0E5E3A}
+.listbtn.on{border-color:#0E5E3A;box-shadow:0 0 0 2px #0E5E3A inset;background:#F3F9F5}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.day{min-height:44px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:13.5px;font-weight:600}
+.d-free{background:#E3F1E9;color:#0B4F31}.d-busy{background:#FDECEA;color:#9F1F14;text-decoration:line-through}.d-block{background:#EEF1EF;color:#55615B}.d-empty{background:transparent}
+.toast{border-radius:12px;padding:14px 16px;font-weight:500}
+.t-ok{background:#E3F1E9;color:#0B4F31;border:1px solid #B9DCC7}.t-warn{background:#FEF3C7;color:#78350F;border:1px solid #F5D98B}.t-err{background:#FDECEA;color:#9F1F14;border:1px solid #F1B8B2}.t-info{background:#E6EEFF;color:#1E3A8A;border:1px solid #BCD0FB}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
